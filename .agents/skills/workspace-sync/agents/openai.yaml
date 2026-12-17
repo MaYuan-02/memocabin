@@ -1,0 +1,4 @@
+interface:
+  display_name: "同步私有工作区"
+  short_description: "在设备之间交接记忆、任务和技能，核对私有远端与本地改动"
+  default_prompt: "请用 $workspace-sync 检查私有工作区的同步状态，先不要推送。"

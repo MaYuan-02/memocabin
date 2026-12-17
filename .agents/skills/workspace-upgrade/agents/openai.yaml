@@ -1,0 +1,4 @@
+interface:
+  display_name: "升级工作区"
+  short_description: "检查模板稳定版本，合并个性化修改，验证并按需提交升级"
+  default_prompt: "请用 $workspace-upgrade 预览模板更新，告诉我哪些本地改动需要合并。"

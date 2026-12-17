@@ -1,0 +1,30 @@
+{
+  "version": "v1.0.0",
+  "files": {
+    ".agents/skills/memocabin-review/SKILL.md": "f5b0190be299bd58e6fa0f19b0d0449cb2e9fea689ee4944e79186b62999360f",
+    ".agents/skills/memocabin-review/agents/openai.yaml": "d6e7898644794c57362517de2871fb9465ea4d99bda00022ccfa4fc30c791e31",
+    ".agents/skills/workspace-sync/SKILL.md": "2a45b8c73bf494ae1293d8062a26cf5b82cc34d0b379f0cb1290bf40b40162bf",
+    ".agents/skills/workspace-sync/agents/openai.yaml": "8b2eaebe3f67ae2d5954293c08ec37598121b8dd9eb9be1ee6c165e126e442a6",
+    ".agents/skills/workspace-upgrade/SKILL.md": "7592a12647fc546665bea25db22f39d2248c1512f09e50421b0870f2e8eadfa2",
+    ".agents/skills/workspace-upgrade/agents/openai.yaml": "b47e543a3deb70f92a126f3b407b333d0e1a1b420a02b7e9e9a2de1d5961296f",
+    ".agents/skills/workspace-upgrade/scripts/upgrade.py": "f134aa50e0199a21d61d82500cb8ab7ac8fc20d101316e7f2b4f9028bd05bca5",
+    ".gitignore": "09e85219b9a40e11d0b7c8597aaf8553b78f06800d617b83419d2777d2e78471",
+    "AGENTS.md": "bd2a2a9eb9f77e7f1d6e9e164ff47f26ff3407589c9f06bcff8119dbf7dff1b0",
+    "LICENSE": "6a79102532133f21e6204e1a9f6e5f40bffe3d43a89f3c191a3ba6ce7e0a8c69",
+    "README.en.md": "9f50761dacaa4c5339e58c86074cf9cc0d09c0fdbab157241fbbad5002ad57d0",
+    "README.md": "4526cf5f2c2c45b7933e19767218cb7276a88d97588dd399ab64302fd89a4f94",
+    "assets/memo.svg": "a26e4b01532aff9bc383c90270670ca1ec703373c048cdec50cc7dac324957f1",
+    "docs/example.md": "e920907aab5d7e3b0d0b9f5d080f252f6dbf1c7284a1c9dd82440e3a80d1417e",
+    "docs/guide.md": "7b96f0e73f36b42b27dd85d6268281413f83dce184d1a48bb9ca3539d6a11c11",
+    "docs/upgrade.md": "696f15bee0d5044c6e124e20d52a3768378154df6e632becfc823562bd565c6a",
+    "environment.example.md": "1608436eb459ee1523cef8c8d35b8af967b640b99b30b5184702629921cd1d3f",
+    "scripts/__init__.py": "1b26c394596ad35840804629dbfd22d6d06ef967e03a8ffd999101ab0c1e1bdc",
+    "scripts/desk.py": "aa522ac3039a7f6ae753629d6eba0877139a962d68b5cc602dd25c745362d393",
+    "scripts/memocabin.py": "e611cc6d62a3fffbf3f1935558e9e9cbef06e7b3ba20af55df122eb70ae80efd",
+    "scripts/pack.py": "3460f5ee9bc2d2ca57a293875b187aa44527336b00b7ef6353cda4579a9bb820",
+    "scripts/release.py": "b556cce687609f84af1b509dd2db8c7b55520ee1348b98a35b6b351d82dd5108",
+    "tests/test_desk.py": "f341778f30d709afc2830f1239a7949fcb9a5ab6b502c44fffa65debb457caf6",
+    "tests/test_package.py": "83493988d784ac5089bfa4f8033d9b75e629e9fe29622bc653c637f85e2a9961",
+    "tests/test_upgrade.py": "967856424cc52f06b142e077d871537b22f4474e02f5f91fb6e488b1bac181cc"
+  }
+}
